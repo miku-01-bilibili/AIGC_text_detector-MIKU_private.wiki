@@ -44,5 +44,16 @@
 
 ***
 
+## ****3. 输出文件说明****
+<html>
+<body>
+<!--StartFragment-->
+文件名 | 功能说明
+-- | --
+my_thesis.txt | 输入文件，必须为 UTF-8 编码，包含待检测的论文或文章内容
+detection_results.csv | 检测结果表格，逐段列出概率和风险等级
+high_risk_paragraphs.txt | 提取出的高风险段落，附带编号和统计信息
 
-
+<!--EndFragment-->
+</body>
+</html>
