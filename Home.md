@@ -15,7 +15,7 @@
 
 ## ****2. 执行检测脚本****
 
-PAT1:
+### PAT1:
 **运行风险检测** : `python detect_thesis_risk.py`
 
 > **功能：**
@@ -24,7 +24,7 @@ PAT1:
 
 > **生成结果文件：** : `detection_results.csv`
 
-PAT2:
+### PAT2:
 **提取高风险段落** : `python extract_high_risk.py`
 > **功能：**
 * 自动筛选出所有高风险段落（概率 ≥ 0.9）。
