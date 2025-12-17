@@ -16,6 +16,5 @@
 
 ### Step 1: 风险检测
 运行：
-```bash
+
 python detect_thesis_risk.py
-```markdown
