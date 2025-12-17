@@ -16,5 +16,4 @@
 
 ### Step 1: 风险检测
 运行：
-
-python detect_thesis_risk.py
+```bash python detect_thesis_risk.py
