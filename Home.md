@@ -17,4 +17,10 @@
 ### Step 1: 风险检测
 运行：
 ```bash
-python detect_thesis_risk.py
+python detect_thesis_risk.py 
+
+✅ 功能
+
+按段落检测 AI 生成概率
+
+输出风险等级（高风险 / 中风险 / 低风险）
