@@ -96,3 +96,6 @@ python extract_high_risk.py
 
 ***
 
+## 致谢
+https://github.com/YuchuanTian/AIGC_text_detector
+在此基础上新增两个python文件 `detect_thesis_risk.py` `extract_hight_risk.py` ，提高可读性.
