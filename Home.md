@@ -18,6 +18,7 @@
 运行：
 ```bash
 python detect_thesis_risk.py 
+```
 
 ✅ 功能
 
