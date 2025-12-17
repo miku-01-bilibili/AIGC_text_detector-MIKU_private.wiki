@@ -16,20 +16,20 @@
 ## ****2. 执行检测脚本****
 
 ### PAT1:
-**运行风险检测** : `python detect_thesis_risk.py`
+**运行风险检测** : **`python detect_thesis_risk.py`**
 
 > **功能：**
 * 按段落检测 AI 生成概率。
 * 输出风险等级（高风险、中风险、低风险）。
 
-> **生成结果文件：** : `detection_results.csv`
+> **生成结果文件：** : **`detection_results.csv`**
 
 ### PAT2:
-**提取高风险段落** : `python extract_high_risk.py`
+**提取高风险段落** : **`python extract_high_risk.py`**
 > **功能：**
 * 自动筛选出所有高风险段落（概率 ≥ 0.9）。
 
-> **生成结果文件：** : `high_risk_paragraphs.txt`
+> **生成结果文件：** : **`high_risk_paragraphs.txt`**
 
 > * 注明：
 * 包含所有高风险段落的原文。
