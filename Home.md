@@ -24,7 +24,7 @@
 `* detection_results.csv`
 * 注明：包含每个段落的检测概率和风险等级。可用于后续分析或人工复查。
 
-> **提取高风险段落**
+**提取高风险段落**
 `python extract_high_risk.py`
 
 ***
