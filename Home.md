@@ -29,6 +29,7 @@ python detect_thesis_risk.py
 📂 生成结果文件 ： `detection_results.csv` → 包含每个段落的检测概率和风险等级
 
 ### Step 2: 提取高风险段落
+运行：
 ```bash
 python extract_high_risk.py
 ```
